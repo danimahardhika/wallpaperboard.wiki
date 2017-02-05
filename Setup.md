@@ -1,5 +1,3 @@
-**NOTE:** Screenshot taken from [CandyBar](https://github.com/danimahardhika/candybar-library/) library which actually has similar step by step
-
 ## **1. Download Sample Project**
 First you need to download sample project from <a href="https://github.com/danimahardhika/wallpaperboard-sample" target="_blank">here</a>.
 
