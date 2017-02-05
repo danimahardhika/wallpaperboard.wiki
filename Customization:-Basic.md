@@ -1,6 +1,6 @@
 Files that you need to see:
 <br>1. [`dashboard_configurations.xml`](https://github.com/danimahardhika/wallpaperboard/wiki/Customization:-Basic#1-dashboard-configurations)
-<br>2. `License.java`
+<br>2. [`License.java`](https://github.com/danimahardhika/wallpaperboard/wiki/Customization:-Basic#2-license-checker-and-donation)
 
 ## 1. Dashboard Configurations
 Open `dashboard_configurations.xml` inside values folder, there will be a lot of options to configure the dashboard.
@@ -57,36 +57,4 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 * `about_link_1_title` &#8594; Link 1 text. Link 1 must be included.
 * `about_link_1_url` &#8594; Link 1 url, you can set url freely, just put the url here.
 * `about_link_2_title` &#8594; Link 2 text. Link 2 is optional.
-* `about_link_2_url` &#8594; Link 2 url, you can set url freely, just put the url here. If you don't want to show link 2, just set `about_link_2_url` to empty `<string name="about_link_2_url"></string>`.
-* `show_contributors_dialog` &#8594; Show contribution dialog. Take a look inside `values/xml/contributors.xml` to add contributor.
-
-#### Donation
-* `enable_donation` &#8594; `(true)` Enable and show donation in navigation drawer. `(false)` Disable and hide donation in navigation drawer. Take a look inside `License.java` for donation product.
-
-## 2. License Checker and Donation
-**NOTE: IF YOU DISABLE LICENSE CHECKER AND DONATION, JUST IGNORE THIS.** 
-<br>But if you enable one of them, License Checker, Donation or both of them, you need to open `License.java` inside `licenses` package. 
-
-* `private static final boolean ENABLE_LICENSE_CHECKER` &#8594; `(true)` Enable license checker. `(false)` Disable license checker.
-* `private static final byte[] SALT` &#8594; Random bytes. For easy way you can go to this site <a href="https://www.random.org/strings/">www.random.org</a>. 
-<br>1. Set generate **20** random strings. 
-<br>2. Each string should be **2** character long. 
-<br>3. Check **numeric digit (0-9)**. 
-<br>4. Choose **each string should be unique**
-<br>5. Get string
-<p>_Here an example_</p>
-```java
-private static final byte[] SALT = new byte[] {
-    66, 57, 94, 14, 05, 33, 22, 55, 10, 48, 90, 45, 40, 02, 36, 88, 76, 71, 86, 51
-};
-````
-* `private static final String LICENSE_KEY` &#8594; You can get your license key from Google Developer Console. Open your app, choose **Services & APIs**, you will see your license key there.
-<p>_Here an example_</p>
-```java
-private static final String LICENSE_KEY = "abvd$dsfb1235sdfb125...";
-```
-**NOTE:** You need to setup `SALT` and `LICENSE_KEY` if you enable **License Checker**. You need to setup only `LICENSE_KEY` if you disable **License Checker** and enable **Donation** or **Premium Request**.
-
-* `private static final InAppBilling[] DONATION_PRODUCT` &#8594; Donation InApp Product Id.
-
-**<p>More info about InApp-Purchase can be found [here](https://github.com/danimahardhika/candybar-library/wiki/InApp-Purchase).<p>**
+* `about_link_2_url` &#8594; Link 
