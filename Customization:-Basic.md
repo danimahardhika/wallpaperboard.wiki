@@ -30,7 +30,7 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 #### Wallpapers
 * `wallpaper_json` &#8594; Wallpaper json link. You can see json example [here](https://raw.githubusercontent.com/danimahardhika/wallpaperboard/master/json%20example/wallpaper_sample.json).
 
-**NOTE:** Your wallpaper format **MUST** be `*.jpeg` or `*.jpg`.
+**NOTE:** Your wallpaper format **SHOULD** be `*.jpeg` or `*.jpg`.
 
 * `enable_wallpaper_download` &#8594; `(true)` User able to download wallpaper. `(false)` User not able to download wallpaper, but user still able to apply wallpaper from dashboard.
 * `card_wallpaper_auto_generated_color` &#8594; `(true)` Wallpaper card background color will be generated automatically based on wallpaper vibrant color. `(false)` Wallpaper card background will remain white or dark grey depends on theme used, light or dark.
