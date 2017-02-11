@@ -48,7 +48,6 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 * `about_image` &#8594; About header image, you can use color hex, drawable or image url.
  * If you don't want to show image just set to empty `<string name="about_image"></string>`.
  * If you want to use solid color, you can put color hex `<string name="about_image">#F44336</string>`.
-* `about_image_height` &#8594; About image height, default is `120dp`.
 * `about_profile_image` &#8594; Profile image on about header, you can use drawable or image url for profile image.
 * `about_title` &#8594; Text below `about_profile_image`.
 * `about_desc` &#8594; Text below `about_title`, support html formatting.
