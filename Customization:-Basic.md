@@ -1,6 +1,6 @@
 Files that you need to see:
-<br>1. [`dashboard_configurations.xml`](https://github.com/danimahardhika/wallpaperboard/wiki/Customization:-Basic#1-dashboard-configurations)
-<br>2. [`License.java`](https://github.com/danimahardhika/wallpaperboard/wiki/Customization:-Basic#2-license-checker-and-donation)
+1. [`dashboard_configurations.xml`](https://github.com/danimahardhika/wallpaperboard/wiki/Customization:-Basic#1-dashboard-configurations)
+2. [`License.java`](https://github.com/danimahardhika/wallpaperboard/wiki/Customization:-Basic#2-license-checker-and-donation)
 
 ## 1. Dashboard Configurations
 Open `dashboard_configurations.xml` inside values folder, there will be a lot of options to configure the dashboard.
@@ -73,14 +73,18 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 <br>3. Check **numeric digit (0-9)**. 
 <br>4. Choose **each string should be unique**
 <br>5. Get string
-<p>_Here an example_</p>
+
+_Here an example_
+
 ```java
 private static final byte[] SALT = new byte[] {
     66, 57, 94, 14, 05, 33, 22, 55, 10, 48, 90, 45, 40, 02, 36, 88, 76, 71, 86, 51
 };
 ````
 * `private static final String LICENSE_KEY` &#8594; You can get your license key from Google Developer Console. Open your app, choose **Services & APIs**, you will see your license key there.
-<p>_Here an example_</p>
+
+_Here an example_
+
 ```java
 private static final String LICENSE_KEY = "abvd$dsfb1235sdfb125...";
 ```
@@ -88,4 +92,4 @@ private static final String LICENSE_KEY = "abvd$dsfb1235sdfb125...";
 
 * `private static final InAppBilling[] DONATION_PRODUCT` &#8594; Donation InApp Product Id.
 
-**<p>More info about InApp-Purchase can be found [here](https://github.com/danimahardhika/candybar-library/wiki/InApp-Purchase).<p>**
+**More info about InApp-Purchase can be found [here](https://github.com/danimahardhika/candybar-library/wiki/InApp-Purchase).**
