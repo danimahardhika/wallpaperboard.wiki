@@ -1,7 +1,23 @@
 ## 1. Dashboard Colors
 Open `colors.xml` inside values folder.
 
-## 2. Dashboard Font
+## 2. Navigation Drawer Icons
+* `ic_drawer_wallpapers.png` &#8594; Wallpapers
+* `ic_drawer_favorites.png` &#8594; Favorites
+* `ic_drawer_settings.png` &#8594; Settings
+* `ic_drawer_about.png` &#8594; About
+* `ic_drawer_donate.png` &#8594; Supports Development
+
+Those are icon name for navigation drawer icons. If you want to replace the icon, create image `.png` format with `114 x 114` pixels dimensions, name it exactly same as icon name provided above. Copy `*.png` file to `drawable-xxxhdpi` folder.
+
+**NOTE:** You only need to create 1 icon for each with white color. Wallpaper Board will recolor it based on color provided in `colors.xml`.
+
+## 3. Favorites Empty Icon
+* `ic_wallpaper_favorite_empty.png`
+
+If you want to replace the icon, create image `.png` format with `640 x 640` pixels dimensions, name it exactly same as icon name provided above. Copy `*.png` file to `drawable-xxxhdpi` folder.
+
+## 4. Dashboard Font
 Default font used is Roboto. If you want to change it, create folder inside `assets` folder named `fonts`. You will need 4 types of font for regular, medium, bold, and logo inside wallpapers section.
 * `Font-Bold.ttf` &#8594; Bold font
 * `Font-Medium.ttf` &#8594; Medium font
@@ -9,7 +25,7 @@ Default font used is Roboto. If you want to change it, create folder inside `ass
 * `Font-Logo.ttf` &#8594; Font used for application name inside wallpapers section
 
 Rename your font exactly same as font name provided above. Copy to `fonts` folder inside `assets` folder.
-## 3. Splash Screen Text
+## 5. Splash Screen Text
 Copy and paste this 
 ```xml 
 <string name="splash_screen_title">Wallpaper Board</string>
