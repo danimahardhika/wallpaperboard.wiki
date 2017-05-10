@@ -9,6 +9,7 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 
 #### Theme
 * `use_dark_theme` &#8594; `(true)` Use dark theme as default theme. `(false)` Use light theme as default theme.
+* `enable_shadow` &#8594; `(true)` Enable shadow. `(false)` Disable shadow.
 
 #### Muzei Live Wallpaper
 * `muzei_art_source_name` &#8594; Muzei Live Wallpaper art source name.
@@ -33,8 +34,8 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 **NOTE:** Your wallpaper format should be `*.jpeg` or `*.jpg`.
 
 * `enable_wallpaper_download` &#8594; `(true)` User able to download wallpaper. `(false)` User not able to download wallpaper, but user still able to apply wallpaper from dashboard.
-* `card_wallpaper_auto_generated_color` &#8594; `(true)` Wallpaper card background color will be generated automatically based on wallpaper vibrant color. `(false)` Wallpaper card background will remain white or dark grey depends on theme used, light or dark.
 * `wallpaper_grid_preview_quality` &#8594; Set wallpapers grid preview image quality. Higher value means higher quality.
+* `enable_wallpaper_card_rounded_corner` &#8594; Enable rounded corner wallpaper card (Only for Android Lollipop and above, automatically disable on Android below Lollipop).
 
 #### Navigation Drawer
 * `navigation_view_header` &#8594; Navigation drawer header image, you can use color hex, drawable or image url. 
@@ -42,7 +43,6 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
  * If you want to use solid color, you can put color hex `<string name="navigation_view_header">#F44336</string>`
 * `navigation_view_header_height` &#8594; Navigation drawer header image height.
 * `navigation_view_header_title` &#8594; Text on navigation drawer header. If you don't want to show text just set to empty `<string name="navigation_view_header_title"></string>`.
-* `navigation_view_width` &#8594; Navigation drawer width, default is `300dp`.
 
 #### About
 * `about_image` &#8594; About header image, you can use color hex, drawable or image url.
