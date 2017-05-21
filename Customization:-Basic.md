@@ -39,10 +39,10 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 
 #### Navigation Drawer
 * `navigation_view_header` &#8594; Navigation drawer header image, you can use color hex, drawable or image url. 
- * If you don't want to show image just set to empty `<string name="navigation_view_header"></string>`.
- * If you want to use solid color, you can put color hex `<string name="navigation_view_header">#F44336</string>`
-* `navigation_view_header_height` &#8594; Navigation drawer header image height.
+  * If you don't want to show image just set to empty `<string name="navigation_view_header"></string>`.
+  * If you want to use solid color, you can put color hex `<string name="navigation_view_header">#F44336</string>`
 * `navigation_view_header_title` &#8594; Text on navigation drawer header. If you don't want to show text just set to empty `<string name="navigation_view_header_title"></string>`.
+* `navigation_view_header_style` &#8594; Change navigation view image header style. Available choices: **normal** and **mini**.
 
 #### About
 * `about_image` &#8594; About header image, you can use color hex, drawable or image url.
