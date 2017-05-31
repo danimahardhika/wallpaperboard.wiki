@@ -17,7 +17,13 @@ Those are icon name for navigation drawer icons. If you want to replace the icon
 
 If you want to replace the icon, create image `.png` format with `640 x 640` pixels dimensions, name it exactly same as icon name provided above. Copy `*.png` file to `drawable-xxxhdpi` folder.
 
-## 4. Dashboard Font
+## 4. Wallpaper Loading Icon
+* `ic_default_image_loading.png` &#8594; Loading icon
+* `ic_default_image_failed.png` &#8594; Failed to load icon
+
+If you want to replace default wallpaper loading icon, create image `.png` format with `300 x 300` or `512 x 512` pixels dimensions, name it exactly same as icon name provided above. Copy `*.png` file to `drawable-xxxhdpi` folder.
+
+## 5. Dashboard Font
 Default font used is Roboto. If you want to change it, create folder inside `assets` folder named `fonts`. You will need 4 types of font for regular, medium, bold, and logo inside wallpapers section.
 * `Font-Bold.ttf` &#8594; Bold font
 * `Font-Medium.ttf` &#8594; Medium font
@@ -25,7 +31,7 @@ Default font used is Roboto. If you want to change it, create folder inside `ass
 * `Font-Logo.ttf` &#8594; Font used for application name inside wallpapers section
 
 Rename your font exactly same as font name provided above. Copy to `fonts` folder inside `assets` folder.
-## 5. Splash Screen Text
+## 6. Splash Screen Text
 Copy and paste this 
 ```xml 
 <string name="splash_screen_title">Wallpaper Board</string>
