@@ -7,6 +7,8 @@ Open `colors.xml` inside values folder.
 * `ic_drawer_settings.png` &#8594; Settings
 * `ic_drawer_about.png` &#8594; About
 * `ic_drawer_donate.png` &#8594; Supports Development
+* `ic_drawer_share.png` &#8594; Share App
+* `ic_drawer_rate_review.png` &#8594; Rate & Review
 
 Those are icon name for navigation drawer icons. If you want to replace the icon, create image `.png` format with `114 x 114` pixels dimensions, name it exactly same as icon name provided above. Copy `*.png` file to `drawable-xxxhdpi` folder.
 
