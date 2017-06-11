@@ -21,7 +21,7 @@ If you want to replace the icon, create image `.png` format with `640 x 640` pix
 * `ic_default_image_loading.png` &#8594; Loading icon
 * `ic_default_image_failed.png` &#8594; Failed to load icon
 
-If you want to replace default wallpaper loading icon, create image `.png` format with `300 x 300` or `512 x 512` pixels dimensions, name it exactly same as icon name provided above. Copy `*.png` file to `drawable-xxxhdpi` folder.
+If you want to replace default wallpaper loading icon, create image `.png` format with `512 x 512` pixels dimensions, name it exactly same as icon name provided above. Copy `*.png` file to `drawable-xxxhdpi` folder.
 
 ## 5. Dashboard Font
 Default font used is Roboto. If you want to change it, create folder inside `assets` folder named `fonts`. You will need 4 types of font for regular, medium, bold, and logo inside wallpapers section.
