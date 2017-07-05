@@ -33,7 +33,7 @@ public class WallpaperBoard extends WallpaperBoardApplication {
 * `setDashboardThemingEnabled(boolean)` &#8594; Enable or disable dashboard theme, if disabled user not be able to change dashboard theme from settings.
 * `setWallpaperGridPreviewQUality(int)` &#8594; Set wallpaper grid thumbnail preview quality
 * `setCrashReportEnabled(boolean)` &#8594; Enable or disable crash report
-* `setJsonStructure(JsonStructure)` &#8594; Use different json structure for cloud wallpapers.
+* `setJsonStructure(JsonStructure)` &#8594; Use different json structure for cloud wallpapers, read [here](https://github.com/danimahardhika/wallpaperboard/wiki/Wallpaper-Json-Structure) for more info.
 
 ## What is default configuration?
 By calling
