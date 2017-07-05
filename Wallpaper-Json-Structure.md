@@ -55,7 +55,7 @@ public class WallpaperBoard extends WallpaperBoardApplication {
                                         .name("name"))
                         .wallpaperStructure(
                                 new JsonStructure.WallpaperStructure("Wallpapers")
-                                        .name("name)
+                                        .name("name")
                                         .author("author")
                                         .url("url")
                                         .thumbUrl("thumbUrl")
@@ -71,7 +71,7 @@ public class WallpaperBoard extends WallpaperBoardApplication {
 
 ## Still confused?
 Here more example
-### You have json with structure like this
+### 1. You have json with structure like this
 ```gradle
 {
     "categories": --> different array name
@@ -113,7 +113,103 @@ The configuration
                                 .name("name"))
                 .wallpaperStructure(
                         new JsonStructure.WallpaperStructure("wallpapers")
-                                .name("name)
+                                .name("name")
+                                .author("author")
+                                .url("url")
+                                .thumbUrl(null)
+                                .category("category"))
+                .build());
+```
+### 2. Another json structure
+```gradle
+{
+    "categories": --> different array name
+        [
+            {
+                "name": "KitKat"
+            },
+            {
+                "name": "Lollipop"
+            }
+        ],
+
+    "wallpapers": --> different array name
+        [
+            {
+		"author": "Taken from androidpolice",
+		"url": "http://www.androidpolice.com/wp-content/uploads/2014/10/nexus2cee_lollipop-wallpaper-01.jpg",
+                "category": "lollipop"
+                --> no name
+                --> no thumbUrl
+	     },
+             {
+		"author": "Taken from androidpolice",
+		"url": "http://www.androidpolice.com/wp-content/uploads/2013/11/nexusae0_wallpaper_50.jpg",
+                "category": "kitkat"
+                --> no name
+                --> no thumbUrl
+	    }
+        ]
+}
+```
+The configuration
+```java
+ configuration.setJsonStructure(
+        new JsonStructure.Builder()
+                .jsonOutputUrl(null)
+                .categoryStructure(
+                        new JsonStructure.CategoryStructure("categories")
+                                .name("name"))
+                .wallpaperStructure(
+                        new JsonStructure.WallpaperStructure("wallpapers")
+                                /* If name set to null, wallpaper name will be generated automatically
+                                 * Like: Wallpaper 1, Wallpaper 2, Wallpaper 3, ... */
+                                .name(null)
+                                .author("author")
+                                .url("url")
+                                .thumbUrl(null)
+                                .category("category"))
+                .build());
+```
+### 2. Weird json structure
+```gradle
+{
+    --> no categories array
+
+    "wallpapers": --> different array name
+        [
+            {
+		"author": "Taken from androidpolice",
+		"url": "http://www.androidpolice.com/wp-content/uploads/2014/10/nexus2cee_lollipop-wallpaper-01.jpg",
+                "category": "lollipop"
+                --> no name
+                --> no thumbUrl
+	     },
+             {
+		"author": "Taken from androidpolice",
+		"url": "http://www.androidpolice.com/wp-content/uploads/2013/11/nexusae0_wallpaper_50.jpg",
+                "category": "kitkat"
+                --> no name
+                --> no thumbUrl
+	    }
+        ]
+}
+```
+The configuration
+```java
+ configuration.setJsonStructure(
+        new JsonStructure.Builder()
+                .jsonOutputUrl(null)
+                .categoryStructure(
+                        new JsonStructure.CategoryStructure("wallpapers")
+                                /* If you use configuration like this, 1 wallpaper must belong to 1 category
+                                 * If 1 wallpaper belongs to more than 1 category, then you can't use this configuration*/
+                                .name("category"))
+                .wallpaperStructure(
+                        new JsonStructure.WallpaperStructure("wallpapers")
+                                /* If name set to null, wallpaper name will be generated automatically
+                                 * Like: Wallpaper 1, Wallpaper 2, Wallpaper 3, ... */
+                                .name(null)
                                 .author("author")
                                 .url("url")
                                 .thumbUrl(null)
