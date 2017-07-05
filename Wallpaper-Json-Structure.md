@@ -162,8 +162,8 @@ The configuration
                                 .name("name"))
                 .wallpaperStructure(
                         new JsonStructure.WallpaperStructure("wallpapers")
-                                /* If name set to null, wallpaper name will be generated automatically
-                                 * Like: Wallpaper 1, Wallpaper 2, Wallpaper 3, ... */
+                            /* If name set to null, wallpaper name will be generated automatically
+                             * Like: Wallpaper 1, Wallpaper 2, Wallpaper 3, ... */
                                 .name(null)
                                 .author("author")
                                 .url("url")
@@ -171,7 +171,58 @@ The configuration
                                 .category("category"))
                 .build());
 ```
-### 2. Weird json structure
+### 3. Weird json structure
+```gradle
+{
+    "categories": --> different array name
+        [
+            {
+                "name": "KitKat"
+            },
+            {
+                "name": "Lollipop"
+            }
+        ],
+
+    "wallpapers": --> different array name
+        [
+            {
+		"creator": "Taken from androidpolice", --> different author name
+		"image": "http://www.androidpolice.com/wp-content/uploads/2014/10/nexus2cee_lollipop-wallpaper-01.jpg", --> different url name
+                "tag": "lollipop" --> different category name
+                --> no name
+                --> no thumbUrl
+	     },
+             {
+		"creator": "Taken from androidpolice", --> different author name
+		"image": "http://www.androidpolice.com/wp-content/uploads/2013/11/nexusae0_wallpaper_50.jpg", --> different url name
+                "tag": "kitkat" --> different category name
+                --> no name
+                --> no thumbUrl
+	    }
+        ]
+}
+```
+The configuration
+```java
+ configuration.setJsonStructure(
+        new JsonStructure.Builder()
+                .jsonOutputUrl(null)
+                .categoryStructure(
+                        new JsonStructure.CategoryStructure("categories")
+                                .name("name"))
+                .wallpaperStructure(
+                        new JsonStructure.WallpaperStructure("wallpapers")
+                            /* If name set to null, wallpaper name will be generated automatically
+                             * Like: Wallpaper 1, Wallpaper 2, Wallpaper 3, ... */
+                                .name(null)
+                                .author("creator")
+                                .url("image")
+                                .thumbUrl(null)
+                                .category("tag"))
+                .build());
+```
+### 4. Another weird json structure
 ```gradle
 {
     --> no categories array
@@ -202,13 +253,13 @@ The configuration
                 .jsonOutputUrl(null)
                 .categoryStructure(
                         new JsonStructure.CategoryStructure("wallpapers")
-                                /* If you use configuration like this, 1 wallpaper must belong to 1 category
-                                 * If 1 wallpaper belongs to more than 1 category, then you can't use this configuration*/
+                            /* If you use configuration like this, 1 wallpaper must belong to 1 category
+                             * If 1 wallpaper belongs to more than 1 category, then you can't use this configuration */
                                 .name("category"))
                 .wallpaperStructure(
                         new JsonStructure.WallpaperStructure("wallpapers")
-                                /* If name set to null, wallpaper name will be generated automatically
-                                 * Like: Wallpaper 1, Wallpaper 2, Wallpaper 3, ... */
+                            /* If name set to null, wallpaper name will be generated automatically
+                             * Like: Wallpaper 1, Wallpaper 2, Wallpaper 3, ... */
                                 .name(null)
                                 .author("author")
                                 .url("url")
