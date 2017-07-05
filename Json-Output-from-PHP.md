@@ -15,12 +15,12 @@ public class WallpaperBoard extends WallpaperBoardApplication {
     public void onCreate() {
         Configuration configuration = new Configuration();
         
-        /* This is default json structure */
         configuration.setJsonStructure(
                 new JsonStructure.Builder()
                         .jsonOutputUrl("https://www.mywebsite.com/wallpapers.php")
-                    /* If you need to post, it's possible too */
+                    /* If you need to post some values, it's possible too */
                         .jsonOutputPost("tag", "value")
+                        .jsonOutputPost("anotherTag", "anotherValue")
                         ...
                         .build());
         
