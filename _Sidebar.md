@@ -2,7 +2,7 @@
 1. [Setup](https://github.com/danimahardhika/wallpaperboard/wiki/Setup)
 2. [Customization: Basic](https://github.com/danimahardhika/wallpaperboard/wiki/Customization:-Basic) &#8594; Necessary
 3. [Customization: Advanced](https://github.com/danimahardhika/wallpaperboard/wiki/Customization:-Advanced) &#8594; Optional
-4. [Dashboard Configuration](https://github.com/danimahardhika/wallpaperboard/wiki/Dashboard-Configurationd) &#8594; Optional
+4. [Dashboard Configuration](https://github.com/danimahardhika/wallpaperboard/wiki/Dashboard-Configuration) &#8594; Optional
 
 ### Others
 * [Wallpaper Json Structure](https://github.com/danimahardhika/wallpaperboard/wiki/Wallpaper-Json-Structure)
