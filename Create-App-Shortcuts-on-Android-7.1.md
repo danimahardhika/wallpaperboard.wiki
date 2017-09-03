@@ -76,4 +76,17 @@ Change it to
 ...
 ```
 
+Last, add this code to `AndroidManifest.xml` inside application tag.
+```java
+<activity android:name="com.your.package.name.activities.SearchShortcut"
+    android:theme="@style/WallpaperTheme"
+    android:noHistory="true"
+    android:excludeFromRecents="true">
+
+    <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+    </intent-filter>
+</activity>
+```
+
 **Shortcuts is set**, make sure you have a device with Android 7.1 to test it.
