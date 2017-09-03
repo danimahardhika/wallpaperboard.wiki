@@ -31,9 +31,10 @@ public class WallpaperBoard extends WallpaperBoardApplication {
 * `setWallpapersGridStyle(GridStyle)` &#8594; Change wallpapers grid style, card of flat.
 * `setShadowEnabled(boolean)` &#8594; Enable or disable shadow
 * `setDashboardThemingEnabled(boolean)` &#8594; Enable or disable dashboard theme, if disabled user not be able to change dashboard theme from settings.
-* `setWallpaperGridPreviewQUality(int)` &#8594; Set wallpaper grid thumbnail preview quality
 * `setCrashReportEnabled(boolean)` &#8594; Enable or disable crash report
 * `setJsonStructure(JsonStructure)` &#8594; Use different json structure for cloud wallpapers, read [here](https://github.com/danimahardhika/wallpaperboard/wiki/Wallpaper-Json-Structure) for more info.
+* `setLatestWallpapersDisplayMax(int)` &#8594; Set value for wallpapers count displayed in latest section
+* `setHighQualityPreviewEnabled(boolean)` &#8594; Set default value for wallpaper preview quality, it can be changed from settings, default is low quality.
 
 ## What is default configuration?
 By calling
@@ -46,10 +47,11 @@ Configuration configuration = new Configuration();
 
 configuration.setNavigationIcon(NavigationIcon.DEFAULT);
 configuration.setNavigationViewHeaderStyle(NavigationViewHeader.NORMAL);
-configuration.setWallpapersGridStyle(GridStyle.FLAT);
+configuration.setWallpapersGridStyle(GridStyle.CARD);
 configuration.setShadowEnabled(true);
 configuration.setDashboardThemingEnabled(true);
-configuration.setWallpaperGridPreviewQuality(4);
+configuration.setLatestWallpapersDisplayMax(20);
+configuration.setHighQualityPreviewEnabled(false);
 configuration.setCrashReportEnabled(true);
 ```
 So if you are not going to change the default configuration, you don't need to add it.
@@ -66,7 +68,6 @@ public class WallpaperBoard extends WallpaperBoardApplication {
         configuration.setNavigationIcon(NavigationIcon.STYLE_4);
         configuration.setNavigationViewHeaderStyle(NavigationViewHeader.MINI);
         configuration.setDashboardThemingEnabled(false);
-        configuration.setWallpapersGridStyle(GridStyle.CARD);
 
         initApplication(configuration);
     }
