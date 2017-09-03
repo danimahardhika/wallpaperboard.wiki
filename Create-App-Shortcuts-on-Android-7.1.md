@@ -77,7 +77,7 @@ Change it to
 ```
 
 Last, add this code to `AndroidManifest.xml` inside application tag.
-```java
+```xml
 <activity android:name="com.your.package.name.activities.SearchShortcut"
     android:theme="@style/WallpaperTheme"
     android:noHistory="true"
