@@ -22,10 +22,6 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 #### Toolbar
 * `toolbar_title` &#8594; Toolbar title inside wallpapers section.
 
-#### Crash Report
-* `dev_email` &#8594; Your email.
-**NOTE:** If you want to use custom crash report (send to email), fill `dev_email` with your email. If you want to use default crash report (send to developer console), leave it to empty `<string name="dev_email"></string>`.
-
 #### Wallpapers
 * `wallpaper_json` &#8594; Wallpaper json link. You can see json example [here](https://raw.githubusercontent.com/danimahardhika/wallpaperboard/master/json%20example/wallpaper_sample.json).
 
@@ -38,7 +34,7 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
   * If you don't want to show image just set to empty `<string name="navigation_view_header"></string>`.
   * If you want to use solid color, you can put color hex `<string name="navigation_view_header">#F44336</string>`
 * `navigation_view_header_title` &#8594; Text on navigation drawer header. If you don't want to show text just set to empty `<string name="navigation_view_header_title"></string>`.
-* `navigation_view_header_style` &#8594; Change navigation view image header style. Available choices: **normal** and **mini**.
+* ~`navigation_view_header_style` &#8594; Change navigation view image header style. Available choices: **normal** and **mini**.~ **<sup>Removed</sup>**
 
 #### About
 * `about_image` &#8594; About header image, you can use color hex, drawable or image url.
