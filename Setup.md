@@ -27,7 +27,8 @@ Check **Compact Empty Middle Packages** and delete `com.dm.wallpaper.board.sampl
 
 <p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5LXgtT0hnRy1fbDg" width="380" align="middle"/></p>
 
-Open `AndroidManifest.xml`, change `package="com.dm.wallpaper.board.sample"` to your package name, for example `package="com.mypackage.name"`. Still inside `AndroidManifest.xml`, scroll to bottom, take a look on image below, make sure B is same to A.
+#### Open `AndroidManifest.xml`
+Change `package="com.dm.wallpaper.board.sample"` to your package name, for example `package="com.mypackage.name"`. Still inside `AndroidManifest.xml`, scroll to bottom, take a look on image below, make sure B is same to A.
 
 <p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5RlVwVlFyNGs1NFk" width="600" align="middle"/></p>
 
