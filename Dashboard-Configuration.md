@@ -1,0 +1,1 @@
+This configuration is optional, but for future updates I think I'm going to add new configurations here.
