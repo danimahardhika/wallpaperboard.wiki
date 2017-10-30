@@ -12,3 +12,6 @@ Welcome to the Wallpaper Board wiki.
 * [App Shortcuts on Android 7.1](https://github.com/danimahardhika/wallpaperboard/wiki/Create-App-Shortcuts-on-Android-7.1)
 * [InApp Purchase](https://github.com/danimahardhika/candybar-library/wiki/InApp-Purchase)
 * [How to Update](https://github.com/danimahardhika/wallpaperboard/wiki/How-to-Update)
+
+## Deprecated
+* [Dashboard Configuration](https://github.com/danimahardhika/wallpaperboard/wiki/Dashboard-Configuration-%5BDEPRECATED%5D)
