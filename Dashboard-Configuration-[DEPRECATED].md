@@ -1,3 +1,7 @@
+## This Configuration is Deprecated
+## If you are using release 1.7.0-b1 and up check here instead
+
+
 This configuration is optional, but for future updates I think I'm going to add new configurations here.
 
 ## What is dashboard configuration?
