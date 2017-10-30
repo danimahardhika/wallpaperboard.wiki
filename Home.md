@@ -15,3 +15,4 @@ Welcome to the Wallpaper Board wiki.
 
 ## Deprecated
 * [~Dashboard Configuration~](https://github.com/danimahardhika/wallpaperboard/wiki/Dashboard-Configuration-%5BDEPRECATED%5D)
+* [~Wallpaper Json Structure~](https://github.com/danimahardhika/wallpaperboard/wiki/Wallpaper-Json-Structure-%5BDEPRECATED%5D)
