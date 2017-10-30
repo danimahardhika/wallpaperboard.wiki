@@ -17,7 +17,7 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 * `ic_muzei_logo.png` &#8594; Muzei art source icon located in drawable-xxxhdpi folder. Replace it with your own icon.
 
 #### Splash Screen
-* `ic_splash_screen.png` &#8594; Splash screen icon located in `drawable-nodpi` folder. Replace it with your own icon.
+* `ic_splash_screen.png` &#8594; Splash screen icon located in `mipmap-` folder. Replace it with your own icon.
 
 #### Toolbar
 * `toolbar_title` &#8594; Toolbar title inside wallpapers section.
