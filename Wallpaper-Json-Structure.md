@@ -33,7 +33,7 @@ This is a sample for default json structure. With [dashboard configuration](http
 
 ## How to change wallpaper json structure?
 1. Open `WallpaperBoard.java` inside `apps\java\com.yourpackagename\applications\`.
-2. Use `setJsonStructure()` from `Configuration` to define your own json structure. Be careful, array name, name, author, url, thumbUrl, and category are **case sensitive**.
+2. Use `setJsonStructure()` from `WallpaperBoardConfiguration` to define your own json structure. Be careful, array name, name, author, url, thumbUrl, and category are **case sensitive**.
 
 _Here an example_
 
