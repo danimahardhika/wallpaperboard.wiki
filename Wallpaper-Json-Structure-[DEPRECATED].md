@@ -1,3 +1,6 @@
+## This Json Structure is Deprecated
+## If you are using release 1.7.0-b1 and above check [here](https://github.com/danimahardhika/wallpaperboard/wiki/Wallpaper-Json-Structure) instead
+
 This is a sample for default json structure. With [dashboard configuration](https://github.com/danimahardhika/wallpaperboard/wiki/Dashboard-Configuration) which available in release [1.3.0](https://github.com/danimahardhika/wallpaperboard/releases/tag/1.3.0) and above, you can define your own json structure.
 ```gradle
 {
