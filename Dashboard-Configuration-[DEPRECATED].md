@@ -1,5 +1,5 @@
 ## This Configuration is Deprecated
-## If you are using release 1.7.0-b1 and above [check](https://github.com/danimahardhika/wallpaperboard/wiki/Dashboard-Configuration) here instead
+## If you are using release 1.7.0-b1 and above check [here](https://github.com/danimahardhika/wallpaperboard/wiki/Dashboard-Configuration) instead
 
 
 This configuration is optional, but for future updates I think I'm going to add new configurations here.
