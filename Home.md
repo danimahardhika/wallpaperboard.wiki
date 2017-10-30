@@ -14,4 +14,4 @@ Welcome to the Wallpaper Board wiki.
 * [How to Update](https://github.com/danimahardhika/wallpaperboard/wiki/How-to-Update)
 
 ## Deprecated
-* [Dashboard Configuration](https://github.com/danimahardhika/wallpaperboard/wiki/Dashboard-Configuration-%5BDEPRECATED%5D)
+* [~Dashboard Configuration~](https://github.com/danimahardhika/wallpaperboard/wiki/Dashboard-Configuration-%5BDEPRECATED%5D)
