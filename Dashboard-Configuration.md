@@ -35,6 +35,8 @@ public class WallpaperBoard extends WallpaperBoardApplication {
 * `setJsonStructure(JsonStructure)` &#8594; Use different json structure for cloud wallpapers, read [here](https://github.com/danimahardhika/wallpaperboard/wiki/Wallpaper-Json-Structure) for more info.
 * `setLatestWallpapersDisplayMax(int)` &#8594; Set value for wallpapers count displayed in latest section
 * `setHighQualityPreviewEnabled(boolean)` &#8594; Set default value for wallpaper preview quality, it can be changed from settings, default is low quality.
+* `setAppLogoColor(int)` &#8594; Set app name text color on search bar
+* `setCropWallpaperEnabledByDefault(boolean)` &#8594; Set default value for crop wallpaper, it can be changed from wallpaper settings, default is false.
 
 3. You can add the configuration like this
 ```java
